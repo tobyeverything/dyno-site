@@ -89,6 +89,8 @@
     <li><strong>Social data:</strong> friend connections you make and direct messages you send within the app</li>
     <li><strong>Device token:</strong> push notification token to send you in-app notifications</li>
     <li><strong>Usage data:</strong> points earned, weekly goal progress, and streak history</li>
+    <li><strong>Anonymous crash data:</strong> when the app crashes or hits an error, we collect the stack trace, device model, iOS version, and app version (via Sentry) so we can fix bugs. This data is <em>not</em> linked to your account or identity.</li>
+    <li><strong>Product analytics:</strong> screen views, taps, and app lifecycle events (via PostHog), linked to your Dyno user ID, to help us understand usage patterns and improve the app. We do not record your screen or capture personal content.</li>
   </ul>
 
   <h2>2. How We Use Your Information</h2>
@@ -116,6 +118,12 @@
   </div>
 
   <div class="card">
+    <h3>Apple Sign-In</h3>
+    <p>Used as a primary authentication method. If you sign in with your Apple ID, your name and email (or a private relay email) are shared with Dyno to create your account.<br/>
+    <a href="https://www.apple.com/legal/privacy/" target="_blank">apple.com/legal/privacy</a></p>
+  </div>
+
+  <div class="card">
     <h3>Google Sign-In</h3>
     <p>Used as an optional authentication method. If you sign in with Google, your Google account email and name are shared with Dyno to create your account.<br/>
     <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
@@ -127,12 +135,25 @@
     <a href="https://expo.dev/privacy" target="_blank">expo.dev/privacy</a></p>
   </div>
 
+  <div class="card">
+    <h3>Sentry (Crash Reporting)</h3>
+    <p>Used to collect anonymous crash reports and error data so we can diagnose and fix bugs. Dyno is configured to <em>not</em> send personally identifiable information (PII), IP addresses, or user content to Sentry. Any session replays captured have all text and images masked before upload.<br/>
+    <a href="https://sentry.io/privacy/" target="_blank">sentry.io/privacy</a></p>
+  </div>
+
+  <div class="card">
+    <h3>PostHog (Product Analytics)</h3>
+    <p>Used to understand how people use Dyno so we can improve the experience — for example, which features are popular, which screens have drop-off, and where users encounter friction. We collect screen views, taps, and app lifecycle events, linked to your Dyno user ID. We do <em>not</em> record your screen or capture personal content. Session replay is disabled.<br/>
+    <a href="https://posthog.com/privacy" target="_blank">posthog.com/privacy</a></p>
+  </div>
+
   <h2>4. Data Sharing</h2>
   <p>We do not sell, rent, or share your personal information with third parties for marketing purposes. Your data is only shared with the third-party services listed above as necessary to operate the app.</p>
   <p>Climbing videos and profile information you mark as <strong>public</strong> within the app will be visible to other Dyno users. Content you keep private is only visible to you.</p>
 
-  <h2>5. Data Retention</h2>
-  <p>Your data is retained for as long as your account is active. If you wish to delete your account and all associated data, please contact us at the email below and we will process your request within 30 days.</p>
+  <h2>5. Data Retention and Account Deletion</h2>
+  <p>Your data is retained for as long as your account is active. You can permanently delete your account and all associated data at any time directly from within the app: go to <strong>Profile &rarr; Settings &rarr; Danger Zone &rarr; Delete Account</strong>. Deletion is immediate and cannot be undone — your profile, climbing videos, messages, friends, and all associated data will be removed from our servers.</p>
+  <p>If you are unable to access the in-app deletion for any reason, you may also contact us at the email below and we will process your request within 30 days.</p>
 
   <h2>6. Children's Privacy</h2>
   <p>Dyno is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us and we will delete it.</p>
@@ -158,7 +179,7 @@
   <p><strong>Pang Wei Zhe</strong><br/>
   <a href="mailto:tobypang8@gmail.com">tobypang8@gmail.com</a></p>
 
-  <p class="updated">Last updated: April 3, 2026</p>
+  <p class="updated">Last updated: April 12, 2026</p>
 
 </div>
 
